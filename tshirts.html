@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T-Shirts - ASSthetic</title>
+    <link rel="stylesheet" href="style.css">
+    <script src = "script.js" defer></script>
+</head>
+<body>
+    <section class="product-page">
+        <h1>T-Shirts Collection</h1>
+        
+        <div class="products-grid">
+            
+            <div class="individual-product" onclick="openProduct('white-tshirt')">
+                <div class="product-image">
+                    <img src="assets/whitehoodie.jpg" alt="Classic White T-Shirt">
+                </div>
+                <h3>Classic White T-Shirt</h3>
+                <span class="price">₹2,000</span>
+                <button class="view-details" 
+                    data-title="Classic White T-Shirt" 
+                    data-price="₹2000" 
+                    data-description="A versatile white t-shirt for everyday wear." 
+                    data-image="assets/whitehoodie.jpg">
+                    View Details
+                </button>
+            </div>
+
+            <div class="individual-product" onclick="openProduct('black-tshirt')">
+                <div class="product-image">
+                    <img src="assets/blacktshirt.jpg" alt="Essential Black T-Shirt">
+                </div>
+                <h3>Essential Black T-Shirt</h3>
+                <span class="price">₹2,000</span>
+                <button class="view-details" 
+                    data-title="Essential Black T-Shirt" 
+                    data-price="₹2000" 
+                    data-description="A must-have black t-shirt for any wardrobe." 
+                    data-image="assets/blacktshirt.jpg">
+                    View Details
+                </button>
+            </div>
+
+            <div class="individual-product" onclick="openProduct('logo-tshirt')">
+                <div class="product-image">
+                    <img src="assets/animetshirt.jpg" alt="ASSthetic Logo Tee">
+                </div>
+                <h3>Anime Tshirt</h3>
+                <span class="price">₹2,400</span>
+                <button class="view-details" 
+                    data-title="ASSthetic Logo Tee" 
+                    data-price="₹2400" 
+                    data-description="Show off your style with our ASSthetic logo tee." 
+                    data-image="assets/animetshirt.jpg">
+                    View Details
+                </button>
+            </div>
+
+            <div class="individual-product" onclick="openProduct('tan-tshirt')">
+                <div class="product-image">
+                    <img src="assets/tantshirt.jpg" alt="Tan Basic T-Shirt">
+                </div>
+                <h3>Tan Basic T-Shirt</h3>
+                <span class="price">₹2,200</span>
+                <button class="view-details" 
+                    data-title="Tan Basic T-Shirt" 
+                    data-price="₹2200" 
+                    data-description="A stylish tan t-shirt for a casual look." 
+                    data-image="assets/tantshirt.jpg">
+                    View Details    
+                </button>
+            </div>
+
+            <div class="individual-product" onclick="openProduct('grey-tshirt')">
+                <div class="product-image">
+                    <img src="assets/greytshirt.jpg" alt="Heather Grey T-Shirt">
+                </div>
+                <h3>Heather Grey T-Shirt</h3>
+                <span class="price">₹2,000</span>
+                <button class="view-details" 
+                    data-title="Heather Grey T-Shirt" 
+                    data-price="₹2000" 
+                    data-description="A comfortable heather grey t-shirt for everyday wear." 
+                    data-image="assets/greytshirt.jpg">
+                    View Details
+                </button>
+            </div>
+
+        </div>
+        
+        <div class="back-buttons">
+            <button onclick="window.location.href='index.html'">← Back to Home</button>
+            <button onclick="window.location.href='index.html#collection'">← View Other Products</button>
+        </div>
+    </section>
+<!-- Universal Product Popup -->
+<div id="product-popup" class="popup">
+  <div class="popup-content">
+    <span class="close">&times;</span>
+    <img id="popup-image" src="" alt="Product Image">
+    <h2 id="popup-title"></h2>
+    <p id="popup-description"></p>
+    <h3 id="popup-price"></h3>
+    <button id="add-to-cart">Add to Cart</button>
+  </div>
+</div>
+
+</body>
+</html>

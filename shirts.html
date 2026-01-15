@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shirts & Hoodies - ASSthetic</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <section class="product-page">
+        <h1>Shirts & Hoodies Collection</h1>
+        
+        <div class="products-grid">
+            
+            <div class="individual-product" onclick="openProduct('tan-hoodie')">
+                <div class="product-image">
+                    <img src="assets/hoodie.jpg" alt="Tan Hoodie">
+                </div>
+                <h3>Essential Tan Hoodie</h3>
+                <span class="price">₹1,200</span>
+                <button class="view-details" 
+                    data-title="Essential Tan Hoodie" 
+                    data-price="₹1200" 
+                    data-description="A stylish casual tan-hoodie perfect for any occasion." 
+                    data-image="assets/hoodie.jpg">
+                    View Details
+                </button>
+            </div>
+
+            <div class="individual-product" onclick="openProduct('button-shirt')">
+                <div class="product-image">
+                    <img src="assets/casual.jpg" alt="Casual button-shirt">
+                </div>
+                <h3>Casual Button Shirt</h3>
+                <span class="price">₹600</span>
+                    <button class="view-details" 
+                    data-title="Casual Button Shirt" 
+                    data-price="₹600" 
+                    data-description="A stylish casual button-shirt perfect for any occasion." 
+                    data-image="assets/casual.jpg">
+                    View Details
+                </button>
+            </div>
+
+            <div class="individual-product" onclick="openProduct('logo-hoodie')">
+                <div class="product-image">
+                    <img src="assets/hoodie2.jpg" alt="ASSthetic Logo Hoodie">
+                </div>
+                <h3>ASSthetic Hoodie</h3>
+                <span class="price">₹2,200</span>
+                    <button class="view-details" 
+                    data-title="Hoodie" 
+                    data-price="₹2200" 
+                    data-description="Special ASSthetic logo hoodie for a trendy look." 
+                    data-image="assets/hoodie2.jpg">
+                    View Details
+                </button>
+            </div>
+
+            <div class="individual-product" onclick="openProduct('flannel-shirt')">
+                <div class="product-image">
+                    <img src="assets/flannel.jpg" alt="Brown Flannel Shirt">
+                </div>
+                <h3>Flannel Shirt</h3>
+                <span class="price">₹4,000</span>
+                <button class="view-details" 
+                    data-title="Flannel Shirt" 
+                    data-price="₹4000" 
+                    data-description="A cozy brown flannel shirt for a relaxed style." 
+                    data-image="assets/flannel.jpg">
+                    View Details
+            </div>
+
+            <div class="individual-product" onclick="openProduct('zip-hoodie')">
+                <div class="product-image">
+                    <img src="assets/greyhoodie.jpg" alt="Grey Zip Hoodie">
+                </div>
+                <h3>Grey Zip Hoodie</h3>
+                <span class="price">₹4,800</span>
+                <button class="view-details" 
+                    data-title="Grey Zip Hoodie" 
+                    data-price="₹4800" 
+                    data-description="A comfortable grey zip hoodie for everyday wear." 
+                    data-image="assets/greyhoodie.jpg">
+                    View Details
+                </button>
+            </div>
+
+        </div>
+        
+        <div class="back-buttons">
+            <button onclick="window.location.href='index.html'">← Back to Home</button>
+            <button onclick="window.location.href='index.html#collection'">← View Other Products</button>
+        </div>
+    </section>
+    <!-- Universal Product Popup -->
+<div id="product-popup" class="popup">
+  <div class="popup-content">
+    <span class="close">&times;</span>
+    <img id="popup-image" src="" alt="Product Image">
+    <h2 id="popup-title"></h2>
+    <p id="popup-description"></p>
+    <h3 id="popup-price"></h3>
+    <button id="add-to-cart">Add to Cart</button>
+  </div>
+</div>
+
+
+</body>
+</html>
