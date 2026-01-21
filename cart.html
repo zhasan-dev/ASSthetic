@@ -1,45 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cart - ASSthetic</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - ASSthetic</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <section class="cart-page">
-        <h1>Shopping Cart</h1>
-        
-        <div class="cart-container">
-            <div class="cart-items" id="cartItems">
-                <div class="empty-cart">
-                    <p>Your cart is empty</p>
-                    <button onclick="window.location.href='index.html#collection'">Start Shopping</button>
-                </div>
-            </div>
-            
-            <div class="cart-summary">
-                <h3>Order Summary</h3>
-                <div class="summary-line">
-                    <span>Subtotal:</span>
-                    <span id="subtotal">₹0</span>
-                </div>
-                <div class="summary-line">
-                    <span>Shipping:</span>
-                    <span>₹100</span>
-                </div>
-                <div class="summary-line total">
-                    <span>Total:</span>
-                    <span id="total">₹100</span>
-                </div>
-                <button class="checkout-btn">Proceed to Checkout</button>
-            </div>
+
+<section class="cart-page">
+  <h1>Shopping Cart</h1>
+
+  <div class="cart-container">
+
+    <!-- CART ITEMS -->
+    <div class="cart-items" id="cart-items">
+
+      <!-- Empty state (JS will toggle this) -->
+      <div class="empty-cart" id="empty-cart">
+        <p>Your cart is empty</p>
+        <button onclick="window.location.href='index.html#collection'">
+          Start Shopping
+        </button>
+      </div>
+
+      <!-- Items will be injected here later -->
+      <!--
+      <div class="cart-item">
+        <img src="..." />
+        <div>
+          <h4>Product Name</h4>
+          <p>₹2000</p>
         </div>
-        
-        <div class="back-buttons">
-            <button onclick="window.location.href='index.html'">← Back to Home</button>
-            <button onclick="window.location.href='index.html#collection'">← Continue Shopping</button>
-        </div>
-    </section>
+      </div>
+      -->
+
+    </div>
+
+    <!-- CART SUMMARY -->
+    <div class="cart-summary">
+      <h3>Order Summary</h3>
+
+      <div class="summary-line">
+        <span>Subtotal:</span>
+        <span id="subtotal">₹0</span>
+      </div>
+
+      <div class="summary-line">
+        <span>Shipping:</span>
+        <span id="shipping">₹100</span>
+      </div>
+
+      <div class="summary-line total">
+        <span>Total:</span>
+        <span id="total">₹100</span>
+      </div>
+
+      <button class="checkout-btn" id="checkout-btn">
+        Proceed to Checkout
+      </button>
+    </div>
+
+  </div>
+
+  <div class="back-buttons">
+    <button onclick="window.location.href='index.html'">← Back to Home</button>
+    <button onclick="window.location.href='index.html#collection'">
+      ← Continue Shopping
+    </button>
+  </div>
+</section>
+
 </body>
 </html>

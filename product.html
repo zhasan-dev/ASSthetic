@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product - ASSthetic</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="product-page">
+
+    <!-- Back Navigation -->
+    <div class="back-buttons">
+      <button onclick="history.back()">← Back</button>
+      <button onclick="window.location.href='index.html'">Home</button>
+    </div>
+
+    <!-- Product Content -->
+    <div class="product-details">
+
+      <div class="product-image">
+        <img id="product-image" src="assets/placeholder.jpg" alt="Product Image">
+      </div>
+
+      <div class="product-info">
+        <h1 id="product-name">Loading...</h1>
+        <p id="product-category"></p>
+        <h2 id="product-price"></h2>
+
+        <button id="add-to-cart">Add to Cart</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <script src="product.js"></script>
+</body>
+</html>

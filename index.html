@@ -1,114 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ASSthetic</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASSthetic</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">
-                <img src="assets/logo.png" alt="ASSthetic Logo">
-            </div>
-            <ul>
-                <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#collection">Collection</a>
-                <a href="#about">About</a>
-                <a href="#contact">Contact Us</a>
-                </div>
-            </ul>
-            <div class="nav-icons">
-            <a href="profile.html" class="profile">👤</a>
-            <a href="cart.html" class="cart">🛒 <span class="cart-count">0</span></a>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="assets/logo.png" alt="ASSthetic Logo">
+      </div>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#collection">Collection</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+
+      <div class="nav-icons">
+        <a href="profile.html">👤</a>
+        <a href="cart.html">🛒 <span class="cart-count">0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="assets/bg-video.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+      <h1>ASSthetic</h1>
+      <p>Modern street-wear for style-conscious people at reasonable prices</p>
+      <button onclick="document.getElementById('collection').scrollIntoView({behavior:'smooth'})">
+        See Collection
+      </button>
+    </div>
+  </section>
+
+  <!-- ================= COLLECTION (CATEGORIES) ================= -->
+  <section class="products" id="collection">
+    <h2>Our Collection</h2>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-image">
+          <img src="assets/Tshirt.jpg" alt="T-Shirts">
+          <div class="overlay"></div>
         </div>
+        <h3>T-Shirts</h3>
+        <p>Comfortable everyday essentials in premium cotton</p>
+        <button onclick="window.location.href='tshirts.html'">
+          Shop T-Shirts
+        </button>
+      </div>
 
-        </nav>
-    </header>
-    <section class="hero" id="home">
-        <video autoplay muted loop playsinline class="bg-video">
-            <source src="assets/bg-video.mp4" type="video/mp4">
-            <!-- fallback -->
-        </video>
-        <div class="hero-content">
-            <h1>ASSthetic</h1>
-            <p>Modern street-wears for style -conscious peoples in reasonable price</p>
-            <button>See Collection</button>
+      <div class="product-card">
+        <div class="product-image">
+          <img src="assets/shirt.jpg" alt="Shirts & Hoodies">
+          <div class="overlay"></div>
         </div>
-    </section>
-    <section class="products" id="collection">
-        <h2>Our Collection</h2>
-        <div class="product-grid">
-            
-            <div class="product-card">
-                <div class="product-image">
-                    <img src="assets/Tshirt.jpg" alt="T-Shirts">
-                    <div class="overlay"></div>
-                </div>
-                <h3>T-Shirts</h3>
-                <p>Comfortable everyday essentials in premium cotton</p>
-                <button onclick="window.location.href='tshirts.html'">Shop T-Shirts</button>
-            </div>
+        <h3>Shirts & Hoodies</h3>
+        <p>Stylish layers perfect for any season</p>
+        <button onclick="window.location.href='shirts.html'">
+          Shop Shirts
+        </button>
+      </div>
 
-            <div class="product-card">
-                <div class="product-image">
-                    <img src="assets/shirt.jpg" alt="shirts">
-                    <div class="overlay"></div>
-                </div>
-                <h3>Shirts & Hoodies</h3>
-                <p>Stylish layers perfect for any season</p>
-                <button onclick="window.location.href='shirts.html'">Shop Shirts</button>
-            </div>
-
-            <div class="product-card">
-                <div class="product-image">
-                    <img src="assets/Tshirt.jpg" alt="jeans">
-                    <div class="overlay"></div>
-                </div>
-                <h3>Jeans</h3>
-                <p>Premium denim with the perfect fit</p>
-                <button onclick="window.location.href='jeans.html'">Shop Jeans</button>
-            </div>
-
+      <div class="product-card">
+        <div class="product-image">
+          <img src="assets/jeans.jpg" alt="Jeans">
+          <div class="overlay"></div>
         </div>
-    </section>
-    <section class="about" id="about">
-        <h2>About ASSthetic</h2>
-        <p>ASSthetic was born from the idea that style shouldn't break the bank. We believe everyone deserves to look good and feel confident in what they wear.</p>
-        
-        <p>Our carefully curated collection focuses on timeless pieces with a modern twist. From comfortable t-shirts to stylish hoodies and perfect-fit jeans - every piece is designed for the style-conscious individual who values both quality and affordability.</p>
-        
-        <p>We use premium materials and sustainable practices to create clothing that not only looks good but feels good too. ASSthetic is more than just clothing - it's about expressing your unique aesthetic while staying true to your values.</p>
-    </section>
-<footer>
+        <h3>Jeans</h3>
+        <p>Premium denim with the perfect fit</p>
+        <button onclick="window.location.href='jeans.html'">
+          Shop Jeans
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NEW: RECOMMENDED ================= -->
+  <!-- JS will fill this with REAL products from DB -->
+  <section class="horizontal-section">
+    <h2>Recommended For You</h2>
+    <div class="horizontal-list" id="recommended-list"></div>
+  </section>
+
+  <!-- ================= NEW: BEST SELLERS ================= -->
+  <!-- JS will fill this with REAL products from DB -->
+  <section class="horizontal-section">
+    <h2>Best Sellers</h2>
+    <div class="horizontal-list" id="bestseller-list"></div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <h2>About ASSthetic</h2>
+    <p>
+      ASSthetic was born from the idea that style shouldn’t break the bank.
+      We believe everyone deserves to look confident and comfortable.
+    </p>
+    <p>
+      Our streetwear blends quality, affordability, and timeless design.
+    </p>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="contact">
     <div class="footer-content">
-        <div class="footer-section">
-            <h3>Contact Us</h3>
-            <p>Email: hello@assthetic.com</p>
-            <p>Phone: +91 9876543210</p>
-        </div>
-        
-        <div class="footer-section">
-            <h3>Follow Us</h3>
-            <a href="#">Instagram</a>
-            <a href="#">Facebook</a>
-            <a href="#">WhatsApp</a>
-        </div>
-        
-        <div class="footer-section">
-            <h3>Policies</h3>
-            <a href="#">Size Guide</a>
-            <a href="#">Return Policy</a>
-            <a href="#">Privacy Policy</a>
-        </div>
+
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>Email: hello@assthetic.com</p>
+        <p>Phone: +91 9876543210</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">WhatsApp</a>
+      </div>
+
+      <div class="footer-section">
+        <h3>Policies</h3>
+        <a href="#">Size Guide</a>
+        <a href="#">Return Policy</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+
     </div>
-    
+
     <div class="footer-bottom">
-        <p>&copy; 2024 ASSthetic. All rights reserved.</p>
+      <p>&copy; 2024 ASSthetic. All rights reserved.</p>
     </div>
-</footer>
+  </footer>
+
 </body>
 </html>

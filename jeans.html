@@ -1,111 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jeans - ASSthetic</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeans - ASSthetic</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <section class="product-page">
-        <h1>Jeans Collection</h1>
-        
-        <div class="products-grid">
-            
-            <div class="individual-product" onclick="openProduct('slim-jeans')">
-                <div class="product-image">
-                    <img src="assets/slimjeans.jpg" alt="Slim Fit Blue Jeans">
-                </div>
-                <h3>Slim Fit Blue Jeans</h3>
-                <span class="price">₹5,200</span>
-                <button class="view-details" 
-                    data-title="Slim Fit Blue Jeans" 
-                    data-price="₹5200" 
-                    data-description="A classic pair of slim fit blue jeans for everyday wear." 
-                    data-image="assets/slimjeans.jpg">
-                    View Details
-                </button>
-            </div>
 
-            <div class="individual-product" onclick="openProduct('straight-jeans')">
-                <div class="product-image">
-                    <img src="assets/straightjeans.jpg" alt="Straight Leg Jeans">
-                </div>
-                <h3>Straight Leg Jeans</h3>
-                <span class="price">₹4,800</span>
-                <button class="view-details" 
-                    data-title="Straight Leg Jeans" 
-                    data-price="₹4800" 
-                    data-description="Comfortable straight leg jeans for a relaxed fit." 
-                    data-image="assets/straightjeans.jpg">
-                    View Details
-                </button>
-            </div>
+<section class="product-page">
+  <h1>Jeans Collection</h1>
 
-            <div class="individual-product" onclick="openProduct('black-jeans')">
-                <div class="product-image">
-                    <img src="assets/blackjeans.jpg" alt="Black Skinny Jeans">
-                </div>
-                <h3>Black Skinny Jeans</h3>
-                <span class="price">₹5,400</span>
-                <button class="view-details" 
-                    data-title="Black Skinny Jeans" 
-                    data-price="₹5400" 
-                    data-description="Stylish black skinny jeans for a modern look." 
-                    data-image="assets/blackjeans.jpg">
-                    View Details
-                </button>
-            </div>
+  <div class="products-grid">
 
-            <div class="individual-product" onclick="openProduct('light-jeans')">
-                <div class="product-image">
-                    <img src="assets/lightjeans.jpg" alt="Light Wash Jeans">
-                </div>
-                <h3>Light Wash Jeans</h3>
-                <span class="price">₹4,960</span>
-                <button class="view-details" 
-                    data-title="Light Wash Jeans" 
-                    data-price="₹4960" 
-                    data-description="Trendy light wash jeans for a casual style." 
-                    data-image="assets/lightjeans.jpg">
-                    View Details
-                </button>
-            </div>
+    <div class="individual-product">
+      <div class="product-image">
+        <img src="assets/slimjeans.jpg" alt="Slim Fit Blue Jeans">
+      </div>
+      <h3>Slim Fit Blue Jeans</h3>
+      <span class="price">₹5,200</span>
+      <button onclick="window.location.href='product.html?id=slim-fit-blue-jeans'">
+        View Details
+      </button>
+    </div>
 
-            <div class="individual-product" onclick="openProduct('ripped-jeans')">
-                <div class="product-image">
-                    <img src="assets/rippedjeans.jpg" alt="Ripped Distressed Jeans">
-                </div>
-                <h3>Distressed Jeans</h3>
-                <span class="price">₹5,600</span>
-                <button class="view-details" 
-                    data-title="Ripped Distressed Jeans" 
-                    data-price="₹5600" 
-                    data-description="Fashionable ripped jeans for a rugged look." 
-                    data-image="assets/rippedjeans.jpg">
-                    View Details
-                </button>
-            </div>
+    <div class="individual-product">
+      <div class="product-image">
+        <img src="assets/straightjeans.jpg" alt="Straight Leg Jeans">
+      </div>
+      <h3>Straight Leg Jeans</h3>
+      <span class="price">₹4,800</span>
+      <button onclick="window.location.href='product.html?id=straight-leg-jeans'">
+        View Details
+      </button>
+    </div>
 
-        </div>
-        
-        <div class="back-buttons">
-            <button onclick="window.location.href='index.html'">← Back to Home</button>
-            <button onclick="window.location.href='index.html#collection'">← View Other Products</button>
-        </div>
-    </section>
-<!-- Universal Product Popup -->
-<div id="product-popup" class="popup">
-  <div class="popup-content">
-    <span class="close">&times;</span>
-    <img id="popup-image" src="" alt="Product Image">
-    <h2 id="popup-title"></h2>
-    <p id="popup-description"></p>
-    <h3 id="popup-price"></h3>
-    <button id="add-to-cart">Add to Cart</button>
+    <div class="individual-product">
+      <div class="product-image">
+        <img src="assets/blackjeans.jpg" alt="Black Skinny Jeans">
+      </div>
+      <h3>Black Skinny Jeans</h3>
+      <span class="price">₹5,400</span>
+      <button onclick="window.location.href='product.html?id=black-skinny-jeans'">
+        View Details
+      </button>
+    </div>
+
+    <div class="individual-product">
+      <div class="product-image">
+        <img src="assets/lightjeans.jpg" alt="Light Wash Jeans">
+      </div>
+      <h3>Light Wash Jeans</h3>
+      <span class="price">₹4,960</span>
+      <button onclick="window.location.href='product.html?id=light-wash-jeans'">
+        View Details
+      </button>
+    </div>
+
+    <div class="individual-product">
+      <div class="product-image">
+        <img src="assets/rippedjeans.jpg" alt="Distressed Jeans">
+      </div>
+      <h3>Distressed Jeans</h3>
+      <span class="price">₹5,600</span>
+      <button onclick="window.location.href='product.html?id=distressed-jeans'">
+        View Details
+      </button>
+    </div>
+
   </div>
-</div>
+
+  <div class="back-buttons">
+    <button onclick="window.location.href='index.html'">← Back to Home</button>
+    <button onclick="window.location.href='index.html#collection'">← View Other Categories</button>
+  </div>
+</section>
 
 </body>
 </html>
